@@ -5,7 +5,9 @@
  * @package salient-child
  */
 
-new AcfTextarea();
+add_action( 'init', function() {
+	new AcfTextarea();
+} );
 
 /**
  * Class AcfTextarea.
