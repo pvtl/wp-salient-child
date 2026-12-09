@@ -4,6 +4,9 @@
  *
  * @package salient-child
  */
+
+// phpcs:disable WordPress.Security.EscapeOutput.OutputNotEscaped -- Email template: output is pre-built trusted HTML and inline CSS.
+
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
@@ -17,11 +20,11 @@ $wrapper = '
     padding-top: ' . ( $settings['body_bg'] != $settings['header_bg'] ? '70px' : '0' ) . ';
     padding-bottom: ' . ( $settings['body_bg'] != $settings['footer_bg'] ? '70px' : '0' ) . ';
 ';
-// $border_radius = $settings['template'] == 'boxed' ? '6px' : '0px';
+// $border_radius = 'boxed' == $settings['template'] ? '6px' : '0px';
 $template_container  = '
 	background-color: #fafafa;
 	width: 100%;
-	max-width: ' . ( $settings['template'] == 'boxed' ? $settings['body_size'] . 'px' : '100%' ) . ';';
+	max-width: ' . ( 'boxed' == $settings['template'] ? $settings['body_size'] . 'px' : '100%' ) . ';';
 $template_header     = '
 	background-color: ' . $settings['header_bg'] . ';
 	color: #f1f1f1;

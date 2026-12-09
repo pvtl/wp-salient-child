@@ -99,4 +99,3 @@ if ( class_exists( 'WPBakeryShortCode' ) ) {
 	class WPBakeryShortCode_Pvtl_Table extends WPBakeryShortCode {
 	}
 }
-

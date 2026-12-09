@@ -4,10 +4,13 @@
  *
  * @package salient-child
  */
+
+// phpcs:disable WordPress.Security.EscapeOutput.OutputNotEscaped -- Email template: output is pre-built trusted HTML and inline CSS.
+
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
-$border_radius   = $settings['template'] == 'boxed' ? '6px' : '0px';
+$border_radius   = 'boxed' == $settings['template'] ? '6px' : '0px';
 $template_footer = '
 	background: ' . $settings['footer_bg'] . ';
 ';
@@ -54,7 +57,7 @@ $credit = '
 		</td>
 	</tr>
 			</table>
-			<?php if ( $settings['footer_powered_by'] != 'off' ) : ?>
+			<?php if ( 'off' != $settings['footer_powered_by'] ) : ?>
 				<p id="powered">Powered by <a href="https://wp.timersys.com/email-templates/?utm_source=emails_template_plugin&utm_medium=powered_link&utm_campaign=Email%20Templates">Email Templates Plugin</a></p>
 			<?php endif; ?>
 		</td>

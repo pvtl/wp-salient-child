@@ -7,7 +7,7 @@
 
 namespace App\Themes\Pvtl\Library;
 
-use \WP_Widget;
+use WP_Widget;
 
 /**
  * Register all widgets
@@ -32,7 +32,7 @@ class Register_Widgets {
 		$files = wp_cache_get( $cache_key, '' );
 
 		if ( false === $files ) {
-			$files = glob( dirname( dirname( __FILE__ ) ) . '/widgets/*.php' );
+			$files = glob( dirname( __DIR__ ) . '/widgets/*.php' );
 			wp_cache_set( $cache_key, $files, '', $cache_expire );
 		}
 

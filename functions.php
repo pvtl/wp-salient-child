@@ -14,7 +14,7 @@ $cache_expire = ( 60 * 60 ) * 1; // 1hr
 $files = wp_cache_get( $cache_key, '' );
 
 if ( false === $files ) {
-	$files = glob( dirname( __FILE__ ) . '/{library,vc-elements}/*.php', GLOB_BRACE );
+	$files = glob( __DIR__ . '/{library,vc-elements}/*.php', GLOB_BRACE );
 	wp_cache_set( $cache_key, $files, '', $cache_expire );
 }
 

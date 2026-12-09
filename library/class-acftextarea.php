@@ -5,9 +5,12 @@
  * @package salient-child
  */
 
-add_action( 'init', function() {
-	new AcfTextarea();
-} );
+add_action(
+	'init',
+	function () {
+		new AcfTextarea();
+	}
+);
 
 /**
  * Class AcfTextarea.

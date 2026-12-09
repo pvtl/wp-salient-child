@@ -7,7 +7,7 @@
 
 add_filter(
 	'mailtpl/customizer_template',
-	function() {
+	function () {
 		return get_stylesheet_directory() . '/email/default.php';
 	}
 );

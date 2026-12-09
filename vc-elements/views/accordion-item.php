@@ -34,7 +34,7 @@ $table = vc_param_group_parse_atts( $atts['table'] );
 		<div class="inner-content">
 		   <?php if ( ! empty( $content ) ) : ?>
 				<div class="content">
-					<?php echo $content; ?>
+					<?php echo $content; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Shortcode content is already-rendered HTML. ?>
 				</div>
 		   <?php endif; ?>
 			<?php if ( ! empty( $table ) ) : ?>
